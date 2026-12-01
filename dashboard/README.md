@@ -24,8 +24,8 @@ npm run dev
 | Dashboard | http://localhost:3000 |
 | Assistant (chat) | http://localhost:3000/assistant |
 
-The three workbooks (`Campaign Results.xlsx`, `Offer Catalog.xlsx`, `Campaign Response.xlsx`) are read from the
-folder **above** `dashboard/` by default. To use another folder, set `DATA_DIR` in `.env.local` or on the command
+The three workbooks (`Campaign Results.xlsx`, `Offer Catalog.xlsx`, `Campaign Response.xlsx`) are in
+**`dashboard/data/`** and are read from there by default. To use another folder, set `DATA_DIR` in `.env.local` or on the command
 line: `DATA_DIR="/path/to/xlsx" npm run dev`.
 
 ### API keys: `.env.local`
@@ -147,7 +147,7 @@ Opening a tool call shows its parameters, the equivalent `/api/metrics` query an
 
 ## Refreshing the data (demo step)
 
-1. Replace any workbook in the data folder, keeping the same file name.
+1. Replace any workbook in `dashboard/data/`, keeping the same file name.
 2. Click **Refresh data** in the header. It reloads only if the file contents changed, saves a new data version,
    and updates the "Last updated" time.
 3. In the **same chat**, ask: `What changed in the data, and which action should we take first?`

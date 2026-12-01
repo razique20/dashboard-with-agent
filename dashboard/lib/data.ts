@@ -104,7 +104,7 @@ export interface Dataset {
 export function dataDir(): string {
   return process.env.DATA_DIR
     ? path.resolve(process.env.DATA_DIR)
-    : path.resolve(process.cwd(), "..");
+    : path.resolve(process.cwd(), "data");
 }
 
 type Raw = Record<string, unknown>;

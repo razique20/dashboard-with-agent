@@ -57,7 +57,7 @@ traced to a function and a URL.
 
 ## 3. Data: loading, joining, checks
 
-`lib/data.ts` loads the three workbooks from `DATA_DIR` (default: the folder above `dashboard/`).
+`lib/data.ts` loads the three workbooks from `DATA_DIR` (default: `dashboard/data/`).
 
 | Step | Rule |
 |---|---|
@@ -247,7 +247,7 @@ Set in `dashboard/.env.local`; see [.env.example](.env.example). Restart `npm ru
 | `GROQ_MODEL` | no | `openai/gpt-oss-120b` | Groq model id |
 | `GROQ_TPM_LIMIT` | no | `8000` | Tokens-per-minute limit used for request sizing and pacing; also learned from Groq errors |
 | `ASSISTANT_SINGLE_CALL` | no | `1` | `1`: one Groq call per question. `0`: agent mode, where the model picks tools. |
-| `DATA_DIR` | no | folder above `dashboard/` | Folder containing the three workbooks |
+| `DATA_DIR` | no | `dashboard/data/` | Folder containing the three workbooks |
 
 ## 10. Verification
 
